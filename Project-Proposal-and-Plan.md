@@ -1,6 +1,6 @@
 **Project Name:** VipraHub 
 
-**Team Members: **
+**Team Members:**
  
 1. Naveena Madepally (17) 
 2. Neha Navgale (19) 
@@ -13,7 +13,7 @@
 
 There are many model repository sites and hosting sites available but there is one stop place for the end user to have both the features. So, in order to overcome this problem, we motivated to created a single application with some extra high end features like share, test, deploy and visualize the output online.  
 
-**Significance/Uniqueness: **
+**Significance/Uniqueness:**
 
 Our application provides follow features: 
 
@@ -27,7 +27,7 @@ Our application provides follow features:
 
 Our objective is to design an open source application with maximum feature which promote users to do reproducible research, manage all their models at one place. Moreover, this will provide great visualization and exposure of contributors work. 
 
-**Scope of the project: **
+### Scope of the project:
 
 **Systems Features:** 
 
@@ -44,8 +44,10 @@ Our objective is to design an open source application with maximum feature which
 11. Repository Accessibility  
 12. Vote and comment on model 
 
-**Related Work and Bibliography:** 
+### Related Work and Bibliography:
 
-ModelHub: http://app.modelhub.ai 
-Google SeedBank: https://research.google.com/seedbank/ 
-GitHub 
+**ModelHub**: http://app.modelhub.ai 
+
+**Google SeedBank**: https://research.google.com/seedbank/ 
+
+**GitHub** 
