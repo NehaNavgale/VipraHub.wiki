@@ -11,15 +11,15 @@
 
 **Motivation:** 
 
-There are many model repository sites and hosting sites available but there is one stop place for the end user to have both the features. So, in order to overcome this problem, we motivated to created a single application with some extra high end features like share, test, deploy and visualize the output online.  
+There are many model repository sites and hosting sites available but there is no one stop place for the end user to have both the features. So, in order to overcome this problem, we motivated to create a single application which will host the model and will act as a repository and will have extra high end features like share, test, deploy and visualize the output online.  
 
 **Significance/Uniqueness:**
 
-Our application provides follow features: 
+Our application provides following features: 
 
 1. Model repository with categorization of models  
-2. Page to track and visualize the series of experiment. 
-3. Test and Deploy online 
+2. Page to track and visualize the series of experiment performed on models. 
+3. Test and Deploy model online 
 4. Share and Vote the model 
 5. Download the model 
 
