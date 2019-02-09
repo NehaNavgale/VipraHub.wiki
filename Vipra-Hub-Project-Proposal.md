@@ -5,7 +5,7 @@
 * Neha Navgale, 19
 
 
-**## ## PROJECT GOALS AND OBJECTI**VES
+## PROJECT GOALS AND OBJECTIVES
 
 ### Motivation:
 
