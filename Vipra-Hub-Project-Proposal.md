@@ -1,5 +1,3 @@
-# **Vipra Hub Project Proposal**
-
 ## **Team Members( (Team #3), Class ID:**
 * Chakra Pavan Kumar Kota, 13
 * Naveena Madepally, 17
