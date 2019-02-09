@@ -87,7 +87,7 @@ ii.	Download Model
 
 2.	Moved closed tasks to “Closed” Pipeline in Zenhub
 
-3.      Created Burndown chart for all the miles stoned
+3.   Created Burndown chart for all the miles stoned
 
 4.	Burndown Chart for Closed Tasks
 
