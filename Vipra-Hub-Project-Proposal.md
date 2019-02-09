@@ -85,12 +85,22 @@ ii.	Download Model
 ### ZenHub Screenshots
 1.	Created tasks for all increments in ZenHub
 
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/ZenHub%20ScreenShots/1.png)
+
 2.	Moved closed tasks to “Closed” Pipeline in Zenhub
+
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/ZenHub%20ScreenShots/2.png)
 
 3.   Created Burndown chart for all the miles stoned
 
-4.	Burndown Chart for Closed Tasks
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/ZenHub%20ScreenShots/3.png)
 
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/ZenHub%20ScreenShots/4.png)
+
+4.	Burndown Chart for Closed Tasks
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/ZenHub%20ScreenShots/5.png)
+
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/ZenHub%20ScreenShots/6.png)
 
 ## TECHNOLOGIES:
 1.	Angular 7, JavaScript
