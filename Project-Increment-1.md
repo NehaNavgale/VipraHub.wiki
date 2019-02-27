@@ -10,15 +10,29 @@
 ## Wireframes and Mockups 
 
 **Home Page**
+
 ![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Wireframes/HomePage.png)
+
+
 **Sign in**
+
 ![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Wireframes/Login.png)
+
+
 **Signup**
+
 ![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Wireframes/Signup.png)
+
+
 **Search Page**
+
 ![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Wireframes/Search.png)
+
+
 **Dashboard**
+
 ![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Wireframes/Dashboard.png)
+
 
 # TESTING
 
