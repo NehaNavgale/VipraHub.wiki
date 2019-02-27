@@ -94,11 +94,9 @@ Work to be Completed:
 1.	Retrospective meeting
 2.	Bug Fixing
 3.	Update Tasks Use stories and Cases in ZenHub  
-4.	Implement Features: 
-5.      Provide feature to search, filter or sort the models 
-6.      Categorization of model
+4.	Implement Features: Provide feature to search,filter or sort the models, Categorization of model
 
-Issues/Concerns:
+### Issues/Concerns:
 None
 
 # RELATED WORK AND BIBLIOGRAPHY: 
