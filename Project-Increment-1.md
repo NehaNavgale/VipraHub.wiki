@@ -68,7 +68,7 @@ Responsibilities:
 Neha (Hours#16):
 1.	Created VipraHub Repository on GitHub.
 2.	Designed Wireframes for Home page.
-3.	Implemented Home page.
+3.	Implemented responsive Home page and displaying top 3 models based on accuracy.
 4.	Performed Unit testing for Login and Registration page using Karma and Jasmin.
 
 Naveena (Hours#16): 
