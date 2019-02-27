@@ -31,7 +31,7 @@
 
 **Dashboard**
 
-![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Wireframes/Dashboard.png)
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Wireframes/Dashboard.PNG)
 
 
 # TESTING
