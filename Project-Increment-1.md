@@ -54,8 +54,9 @@ Neha (Hours#16):
 
 Naveena (Hours#16): 
 1.	Created Project on WebStorm.
-2.	Designed wireframes for Model page.
-3.	Created prototype for Dashboard.
+2.	Designed wireframes for Model dashboard pages.
+3.	Implemented responsive user dashboard.
+4.      Used ng2 charts for statics in user dashboard.
 
 Dharani (Hours#16):
 1.	Created project structure on ZenHub.
