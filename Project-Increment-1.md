@@ -1,8 +1,8 @@
 # Team Members
-Chakra Pavan Kumar Kota, Class ID: 13 
-Naveena Madepally, Class ID: 17 
-Dharani Muli, Class ID: 18 
-Neha Navgale, Class ID: 19 
+* Chakra Pavan Kumar Kota, Class ID: 13 
+* Naveena Madepally, Class ID: 17 
+* Dharani Muli, Class ID: 18 
+* Neha Navgale, Class ID: 19 
 
 
 # DETAIL DESIGN OF FEATURES (USING TOOLS)
@@ -10,12 +10,15 @@ Neha Navgale, Class ID: 19
 ## Wireframes and Mockups 
 
 **Home Page**
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Wireframes/HomePage.png)
 **Sign in**
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Wireframes/Login.png)
 **Signup**
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Wireframes/Signup.png)
 **Search Page**
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Wireframes/Search.png)
 **Dashboard**
-
-# ARCHITECTURE DIAGRAM/SEQUENCE DIAGRAM/CLASS DIAGRAM
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Wireframes/Dashboard.png)
 
 # TESTING
 
@@ -37,6 +40,8 @@ WRITE USER STORIES /USE CASE/SERVICE DESCRIPTION
 
 We have written stories in Zenhub, Kindly click on below link to view 
 https://github.com/NehaNavgale/VipraHub/issues/44#workspaces/viprahub-5c5b25c9ecb0076f3e899927/boards?repos=168255028
+
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Wireframes/ZenHub.png)
 
 # PROJECT MANAGEMENT:
 
