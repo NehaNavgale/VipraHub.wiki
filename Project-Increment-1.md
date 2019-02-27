@@ -50,7 +50,7 @@ USECASES:
 ![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/uml_diagrams/UseCaseDiagram.png)
 ![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/uml_diagrams/use_case_userprofile.png)
 
-WRITE USER STORIES /USE CASE/SERVICE DESCRIPTION
+## WRITE USER STORIES /USE CASE/SERVICE DESCRIPTION
 
 We have written stories in Zenhub, Kindly click on below link to view 
 https://github.com/NehaNavgale/VipraHub/issues/44#workspaces/viprahub-5c5b25c9ecb0076f3e899927/boards?repos=168255028
@@ -95,12 +95,13 @@ Work to be Completed:
 2.	Bug Fixing
 3.	Update Tasks Use stories and Cases in ZenHub  
 4.	Implement Features: 
-•	Provide feature to search, filter or sort the models 
-•	 Categorization of model
+5.      Provide feature to search, filter or sort the models 
+6.      Categorization of model
+
 Issues/Concerns:
 None
 
 # RELATED WORK AND BIBLIOGRAPHY: 
-Model Hub: http://app.modelhub.ai
-Google Seedbank: https://research.google.com/seedbank/ 
-GitHub
+* Model Hub: http://app.modelhub.ai
+* Google Seedbank: https://research.google.com/seedbank/ 
+* GitHub
