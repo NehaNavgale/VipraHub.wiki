@@ -4,13 +4,13 @@
 * Dharani Muli, Class ID: 18 
 * Neha Navgale, Class ID: 19 
 
-#Summary of your project increment 1
+# SUMMARY OF PROJECT ONCREMENT 1
 Write content here
 # DETAIL DESIGN OF FEATURES (USING TOOLS)
 ## Features
-Feature Name:
-Feature Description:
-Feature Screenshots:
+* Feature Name:
+* Feature Description:
+* Feature Screenshots:
 
 ## Architecture diagram/Sequence diagram/Class diagram 
 Name of Diagram:
