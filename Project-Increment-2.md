@@ -17,11 +17,12 @@ Name of Diagram:
 Brief description of diagram:
 
 # TESTING
-Tested Features name:
-Test Description:
+* Tested Features name:
+* Test Description:
 
 # IMPLEMENTATION
 ## Technologies used:
+Write content here
 
 **Submitted code to GitHub**:    https://github.com/NehaNavgale/VipraHub
 
@@ -46,15 +47,12 @@ Should put an image of Zenhub here
 
 ## Work Completed:
 
-Description:
-Write content here
+Brief Description
 
-Responsibilities:
+
+## Responsibilities:
 
 Neha (Hours#):
-Write content here
-
-Naveena (Hours#): 
 Write content here
 
 Dharani (Hours#):
@@ -63,7 +61,11 @@ Write content here
 Pavan Kumar (Hours#):
 Write content here
 
-Work to be Completed:
+Naveena (Hours#): 
+Write content here
+
+
+### Work to be Completed:
 Write content here
 
 ### Issues/Concerns:
