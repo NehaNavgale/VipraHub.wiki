@@ -6,16 +6,19 @@
 
 
 # DETAIL DESIGN OF FEATURES (USING TOOLS)
+Write content here
 
 # TESTING
+Write content here
 
 # IMPLEMENTATION
 **Submitted code to GitHub**:    https://github.com/NehaNavgale/VipraHub
 
 # EXISTING DESIGN/SERVICES/REST API
-
+Write content here
 
 USECASES:
+Write content here
 
 ## WRITE USER STORIES /USE CASE/SERVICE DESCRIPTION
 
@@ -29,25 +32,27 @@ Should put an image of Zenhub here
 ## Work Completed:
 
 Description:
-
+Write content here
 
 Responsibilities:
+
 Neha (Hours#):
+Write content here
 
 Naveena (Hours#): 
- 
+Write content here
 
 Dharani (Hours#):
-
+Write content here
 
 Pavan Kumar (Hours#):
-
+Write content here
 
 Work to be Completed:
-
+Write content here
 
 ### Issues/Concerns:
-
+Write content here
 
 # RELATED WORK AND BIBLIOGRAPHY: 
 * Model Hub: http://app.modelhub.ai
