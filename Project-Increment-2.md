@@ -4,21 +4,36 @@
 * Dharani Muli, Class ID: 18 
 * Neha Navgale, Class ID: 19 
 
-
-# DETAIL DESIGN OF FEATURES (USING TOOLS)
+#Summary of your project increment 1
 Write content here
+# DETAIL DESIGN OF FEATURES (USING TOOLS)
+## Features
+Feature Name:
+Feature Description:
+Feature Screenshots:
+
+## Architecture diagram/Sequence diagram/Class diagram 
+Name of Diagram:
+Brief description of diagram:
 
 # TESTING
-Write content here
+Tested Features name:
+Test Description:
 
 # IMPLEMENTATION
+## Technologies used:
+
 **Submitted code to GitHub**:    https://github.com/NehaNavgale/VipraHub
 
 # EXISTING DESIGN/SERVICES/REST API
-Write content here
+Report all existing services, widget, API or source code you used in your project
 
-USECASES:
-Write content here
+# DEPLOYMENT
+### Deployed at:
+### Deployment Desc:
+
+### Posted Report to the Github Wiki: https://github.com/NehaNavgale/VipraHub/wiki/Project-Increment-2/_edit
+### Posted our source code to GitHub site: https://github.com/NehaNavgale/VipraHub
 
 ## WRITE USER STORIES /USE CASE/SERVICE DESCRIPTION
 
