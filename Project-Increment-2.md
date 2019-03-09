@@ -4,7 +4,7 @@
 * Dharani Muli, Class ID: 18 
 * Neha Navgale, Class ID: 19 
 
-# SUMMARY OF PROJECT ONCREMENT 1
+# SUMMARY OF PROJECT INCREMENT 1
 Write content here
 # DETAIL DESIGN OF FEATURES (USING TOOLS)
 ## Features
