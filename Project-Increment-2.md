@@ -5,7 +5,7 @@
 * Neha Navgale, Class ID: 19 
 
 # SUMMARY OF PROJECT INCREMENT 1
-In this increment we focused on uploading model files on Viprahub, extracting metadata from files, storing that on mongoDB, option to create categories for model, filtering data on home page based on category, searching and sorting models on search page.
+In this increment we focused on upload and search models functionality. User can upload model files on Viprahub in a category by selecting existing categories. If category doesn't exists, user will have the option to create new category. User will be able to then view the top models on the home page and can filter based on categories. We have also provided functionality to search models using keyword and sort the search results.
 
 # DETAIL DESIGN OF FEATURES (USING TOOLS)
 ## Features 1
@@ -32,6 +32,12 @@ In this increment we focused on uploading model files on Viprahub, extracting me
 * Feature Name: Feature to sort models on search page
 * Feature Description:
 * Feature Screenshots:
+
+## Features 6
+* Feature Name: Feature to filter models on search page based on category
+* Feature Description:
+* Feature Screenshots:
+
 
 # IMPLEMENTATION
 ## Technologies used: Angular, NodeJS, MongoDB, ExpressJS
