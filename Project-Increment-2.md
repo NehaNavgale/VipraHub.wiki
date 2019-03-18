@@ -52,8 +52,11 @@ Brief Description
 
 ## Responsibilities:
 
-Neha (Hours#):
-Write content here
+Neha (story points: 3):
+1. Implemented functionality to display deep learning categories on Home page
+2. Implemented feature to filter models based on category selected on home page and display top 3 models of the selected category
+3. Implemented search functionality on search page.
+4. Documentation
 
 Dharani (Hours#):
 Write content here
