@@ -5,33 +5,41 @@
 * Neha Navgale, Class ID: 19 
 
 # SUMMARY OF PROJECT INCREMENT 1
-Write content here
+In this increment we focused on uploading model files on Viprahub, extracting metadata from files, storing that on mongoDB, option to create categories for model, filtering data on home page based on category, searching and sorting models on search page.
+
 # DETAIL DESIGN OF FEATURES (USING TOOLS)
-## Features
-* Feature Name:
+## Features 1
+* Feature Name: Upload model files on viprahub and store it on mongoDB.
 * Feature Description:
 * Feature Screenshots:
 
-## Architecture diagram/Sequence diagram/Class diagram 
-Name of Diagram:
-Brief description of diagram:
+## Features 2
+* Feature Name: Extracting metadata from uploaded files on viprahub
+* Feature Description:
+* Feature Screenshots:
 
-# TESTING
-* Tested Features name:
-* Test Description:
+## Features 3
+* Feature Name: Option for the user to create new category and store category in mongoDB.
+* Feature Description:
+* Feature Screenshots:
+
+## Features 4
+* Feature Name: Feature to search models on search page
+* Feature Description:
+* Feature Screenshots:
+
+## Features 5
+* Feature Name: Feature to sort models on search page
+* Feature Description:
+* Feature Screenshots:
 
 # IMPLEMENTATION
-## Technologies used:
-Write content here
+## Technologies used: Angular, NodeJS, MongoDB, ExpressJS
 
 **Submitted code to GitHub**:    https://github.com/NehaNavgale/VipraHub
 
 # EXISTING DESIGN/SERVICES/REST API
-Report all existing services, widget, API or source code you used in your project
-
-# DEPLOYMENT
-### Deployed at:
-### Deployment Desc:
+NodeJS API, mongoDB routing
 
 ### Posted Report to the Github Wiki: https://github.com/NehaNavgale/VipraHub/wiki/Project-Increment-2/_edit
 ### Posted our source code to GitHub site: https://github.com/NehaNavgale/VipraHub
@@ -67,12 +75,12 @@ Write content here
 Naveena (Hours#): 
 Write content here
 
-
 ### Work to be Completed:
 Write content here
 
 ### Issues/Concerns:
-Write content here
+1. Facing issues with reloading one component on the button click on another component.
+2. Full text search in mongoDB for all the columns in a collection. Found work around by using $or aggregation
 
 # RELATED WORK AND BIBLIOGRAPHY: 
 * Model Hub: http://app.modelhub.ai
