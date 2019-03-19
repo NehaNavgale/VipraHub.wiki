@@ -5,12 +5,18 @@
 * Neha Navgale, Class ID: 19 
 
 # SUMMARY OF PROJECT INCREMENT 1
-In this increment we focused on upload and search models functionality. User can upload model files on Viprahub in a category by selecting existing categories. If category doesn't exists, user will have the option to create new category. User will be able to then view the top models on the home page and can filter based on categories. We have also provided functionality to search models using keyword and sort the search results.
+In this increment we focused on upload and search models functionality. User can upload model files on Viprahub in a category by selecting existing categories. User will be able to then view the top models on the home page and can filter based on categories. We have also provided functionality to search models using keyword and sort the search results.
 
 # DETAIL DESIGN OF FEATURES (USING TOOLS)
 ## Features 1
 * Feature Name: Upload model files on viprahub and store it on mongoDB.
 * Feature Description:
+  1. User is provided with a upload button.
+  2.Once user clicks the upload button popup for uploading model files opens.
+  3.In this popup single file upload and multiple file upload features are implemented.
+  4.User can select a category.
+  5.Uploaded files are saved in mongodb against the selected category.
+  
 * Feature Screenshots:
 
 ## Features 2
@@ -19,21 +25,16 @@ In this increment we focused on upload and search models functionality. User can
 * Feature Screenshots:
 
 ## Features 3
-* Feature Name: Option for the user to create new category and store category in mongoDB.
-* Feature Description:
-* Feature Screenshots:
-
-## Features 4
 * Feature Name: Feature to search models on search page
 * Feature Description:
 * Feature Screenshots:
 
-## Features 5
+## Features 4
 * Feature Name: Feature to sort models on search page
 * Feature Description:
 * Feature Screenshots:
 
-## Features 6
+## Features 5
 * Feature Name: Feature to filter models on search page based on category
 * Feature Description:
 * Feature Screenshots:
@@ -78,8 +79,12 @@ Write content here
 Pavan Kumar (Hours#):
 Write content here
 
-Naveena (Hours#): 
-Write content here
+Naveena (story points:10): 
+1. Created Mongo DB atlas cluster
+2. Added mongo DB connection and routing setup in server file.
+3. Created UI for multiple file upload popup.
+3. Implemented multiple file upload functionality using GridFS and multer in mongoDB.
+4. Documentation
 
 ### Work to be Completed:
 Write content here
