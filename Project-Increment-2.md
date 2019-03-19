@@ -10,12 +10,12 @@ In this increment we focused on upload and search models functionality. User can
 # DETAIL DESIGN OF FEATURES (USING TOOLS)
 ## Features 1
 * Feature Name: Upload model files on viprahub and store it on mongoDB.
-1. Feature Description:
-1. User is provided with a upload button.
-1. Once user clicks the upload button popup for uploading model files opens.
-1. In this popup single file upload and multiple file upload features are implemented.
-1. User can select a category.
-1. Uploaded files are saved in mongodb against the selected category.
+* Feature Description:
+1. User is provided with an upload button.
+2. Once user clicks the upload button popup for uploading model files opens.
+3. In this popup single file upload and multiple file upload features are implemented.
+4. User can select a category.
+5. Uploaded files are saved in mongodb against the selected category.
 
 ## Features 2
 * Feature Name: Extracting metadata from uploaded files on viprahub
@@ -23,18 +23,15 @@ In this increment we focused on upload and search models functionality. User can
 
 ## Features 3
 * Feature Name: Feature to search models on search page
-* Feature Description:
-* Feature Screenshots:
+* Feature Description: User is provided with search option on header. Once user type any keyword and click on search button the search result page will display results based on searched text.
 
 ## Features 4
 * Feature Name: Feature to sort models on search page
 * Feature Description: Should be able to sort the search result based on accuracy and year
 
 ## Features 5
-* Feature Name: Feature to filter models on search page based on category
-* Feature Description:
-* Feature Screenshots:
-
+* Feature Name: Feature to filter models on home page based on category
+* Feature Description: All the existing categories will be displayed on home page. While clicking on any category name the top 3 models of the clicked category based on accuracy will be displayed. 
 
 # IMPLEMENTATION
 ## Technologies used: Angular, NodeJS, MongoDB, ExpressJS
@@ -60,11 +57,11 @@ We have completed all the above mentioned 5 features
 
 ## Responsibilities:
 
-Neha (story points: 3):
+Neha (story points: 5):
 1. Implemented functionality to display deep learning categories on Home page
-2. Implemented feature to filter models based on home page by clicking category name and displaying top 3 models of the selected category
+2. Implemented feature to filter models on home page by clicking category name and displaying top 3 models of the selected category
 3. Implemented search functionality on search page.
-4. Documentation
+4. Contributed in the wiki documentation
 
 Dharani (story points: 4):
 1. Implemented Login and Registration connectivity with firebase.
@@ -75,13 +72,12 @@ Pavan Kumar (story points: 4):
 1. Implemented sorting functionality.
 2. Contributed in the wiki documentation and report submission.
 
-
 Naveena (story points:10): 
 1. Created Mongo DB atlas cluster
 2. Added mongo DB connection and routing setup in server file.
 3. Created UI for multiple file upload popup.
-3. Implemented multiple file upload functionality using GridFS and multer in mongoDB.
-4. Documentation
+4. Implemented multiple file upload functionality using GridFS and multer in mongoDB.
+5. Documentation
 
 ### Work to be Completed:
 1. Download a model 
@@ -90,7 +86,7 @@ Naveena (story points:10):
 4. Vote and comment on model 
 5. Hosting a model 
 6. Testing a model 
-7.Track of experiments 
+7. Track of experiments 
 
 ### Issues/Concerns:
 1. Facing issues with reloading one component on the button click on another component.
