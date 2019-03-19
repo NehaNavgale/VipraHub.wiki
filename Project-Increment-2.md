@@ -41,7 +41,7 @@ In this increment we focused on upload and search models functionality. User can
 # EXISTING DESIGN/SERVICES/REST API
 NodeJS API, mongoDB routing
 
-### Posted Report to the Github Wiki: https://github.com/NehaNavgale/VipraHub/wiki/Project-Increment-2/_edit
+### Posted Report to the Github Wiki: https://github.com/NehaNavgale/VipraHub/wiki/Project-Increment-2
 ### Posted our source code to GitHub site: https://github.com/NehaNavgale/VipraHub
 
 ## WRITE USER STORIES /USE CASE/SERVICE DESCRIPTION
