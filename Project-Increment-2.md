@@ -11,7 +11,7 @@ In this increment we focused on upload and search models functionality. User can
 ## Features 1
 * Feature Name: Upload model files on viprahub and store it on mongoDB.
 * Feature Description:
-  1. User is provided with a upload button.
+  1.User is provided with a upload button.
 
   2.Once user clicks the upload button popup for uploading model files opens.
 
