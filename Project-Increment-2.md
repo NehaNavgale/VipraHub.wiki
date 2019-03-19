@@ -20,13 +20,10 @@ In this increment we focused on upload and search models functionality. User can
   4.User can select a category.
 
   5.Uploaded files are saved in mongodb against the selected category.
-  
-* Feature Screenshots:
 
 ## Features 2
 * Feature Name: Extracting metadata from uploaded files on viprahub
-* Feature Description:
-* Feature Screenshots:
+* Feature Description: Should read data from the meta file and store the data in the MongoDB so that we can performing searching and sorting on models.
 
 ## Features 3
 * Feature Name: Feature to search models on search page
@@ -35,8 +32,7 @@ In this increment we focused on upload and search models functionality. User can
 
 ## Features 4
 * Feature Name: Feature to sort models on search page
-* Feature Description:
-* Feature Screenshots:
+* Feature Description: Should be able to sort the search result based on accuracy and year
 
 ## Features 5
 * Feature Name: Feature to filter models on search page based on category
@@ -60,14 +56,11 @@ NodeJS API, mongoDB routing
 We have written stories in Zenhub, Kindly click on below link to view 
 https://github.com/NehaNavgale/VipraHub/issues/44#workspaces/viprahub-5c5b25c9ecb0076f3e899927/boards?repos=168255028
 
-Should put an image of Zenhub here
-
 # PROJECT MANAGEMENT:
 
 ## Work Completed:
 
-Brief Description
-
+We have completed all the above mentioned 5 features
 
 ## Responsibilities:
 
@@ -77,11 +70,15 @@ Neha (story points: 3):
 3. Implemented search functionality on search page.
 4. Documentation
 
-Dharani (Hours#):
-Write content here
+Dharani (story points: 4):
+1. Implemented Login and Registration connectivity with firebase.
+2. Implemented extracting metadata from uploaded files on viprahub.
+3. Contributed in the wiki documentation and report submission.
 
-Pavan Kumar (Hours#):
-Write content here
+Pavan Kumar (story points: 4):
+1. Implemented sorting functionality.
+2. Contributed in the wiki documentation and report submission.
+
 
 Naveena (story points:10): 
 1. Created Mongo DB atlas cluster
@@ -91,7 +88,13 @@ Naveena (story points:10):
 4. Documentation
 
 ### Work to be Completed:
-Write content here
+1. Download a model 
+2. Categorization of model 
+3. Repository Accessibility  
+4. Vote and comment on model 
+5. Hosting a model 
+6. Testing a model 
+7.Track of experiments 
 
 ### Issues/Concerns:
 1. Facing issues with reloading one component on the button click on another component.
