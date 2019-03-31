@@ -64,7 +64,7 @@ Neha (story points: 5):
 4. Contributed in the wiki documentation
 
 Dharani (story points: 4):
-1. Implemented Login and Registration connectivity with firebase.
+1. Implemented Login and Registration connectivity with MongoDB.
 2. Implemented extracting metadata from uploaded files on viprahub.
 3. Contributed in the wiki documentation and report submission.
 
