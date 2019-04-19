@@ -4,7 +4,7 @@
 * Dharani Muli, Class ID: 18 
 * Neha Navgale, Class ID: 19 
 
-# SUMMARY OF PROJECT INCREMENT 1
+# SUMMARY OF PROJECT INCREMENT 2
 In this increment we focused on upload and search models functionality. User can upload model files on Viprahub in a category by selecting existing categories. User will be able to then view the top models on the home page and can filter based on categories. We have also provided functionality to search models using keyword and sort the search results.
 
 # DETAIL DESIGN OF FEATURES (USING TOOLS)
