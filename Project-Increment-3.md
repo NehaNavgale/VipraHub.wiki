@@ -9,29 +9,27 @@ In this increment we focused on upload and search models functionality. User can
 
 # DETAIL DESIGN OF FEATURES (USING TOOLS)
 ## Features 1
-* Feature Name: Upload model files on viprahub and store it on mongoDB.
+* Feature Name: Download model from MongoDB
 * Feature Description:
-1. User is provided with an upload button.
-2. Once user clicks the upload button popup for uploading model files opens.
-3. In this popup single file upload and multiple file upload features are implemented.
-4. User can select a category.
-5. Uploaded files are saved in mongodb against the selected category.
+1. User is provided with an download button in user model view page
+2. Once user clicks the download button 
+3. 
 
 ## Features 2
-* Feature Name: Extracting metadata from uploaded files on viprahub
-* Feature Description: Should read data from the meta file and store the data in the MongoDB so that we can performing searching and sorting on models.
+* Feature Name: 
+* Feature Description: 
 
 ## Features 3
-* Feature Name: Feature to search models on search page
-* Feature Description: User is provided with search option on header. Once user type any keyword and click on search button the search result page will display results based on searched text.
+* Feature Name: 
+* Feature Description: 
 
 ## Features 4
-* Feature Name: Feature to sort models on search page
-* Feature Description: Should be able to sort the search result based on accuracy and year
+* Feature Name: 
+* Feature Description: 
 
 ## Features 5
-* Feature Name: Feature to filter models on home page based on category
-* Feature Description: All the existing categories will be displayed on home page. While clicking on any category name the top 3 models of the clicked category based on accuracy will be displayed. 
+* Feature Name:
+* Feature Description:  
 
 # IMPLEMENTATION
 ## Technologies used: Angular, NodeJS, MongoDB, ExpressJS
@@ -58,42 +56,33 @@ We have completed all the above mentioned 5 features
 ## Responsibilities:
 
 Neha (story points: 5):
-1. Implemented functionality to display deep learning categories on Home page
-2. Implemented feature to filter models on home page by clicking category name and displaying top 3 models of the selected category
-3. Implemented search functionality on search page.
-4. Contributed in the wiki documentation
+1. 
 
 Dharani (story points: 4):
-1. Implemented Login and Registration connectivity with MongoDB.
-2. Created common services for components communication.
-3. Implemented extracting metadata from uploaded files on viprahub.
-4. Contributed in the wiki documentation and report submission.
+1. 
 
 Pavan Kumar (story points: 4):
-1. Implemented sorting functionality.
-2. Contributed in the wiki documentation and report submission.
+1. 
 
 Naveena (story points:10): 
-1. Created Mongo DB atlas cluster
-2. Added mongo DB connection and routing setup in server file.
-3. Created UI for multiple file upload popup.
-4. Implemented multiple file upload functionality using GridFS and multer in mongoDB.
-5. Documentation
+1. 
 
 ### Work to be Completed:
-1. Download a model 
-2. Categorization of model 
-3. Repository Accessibility  
-4. Vote and comment on model 
-5. Hosting a model 
-6. Testing a model 
-7. Track of experiments 
+
+1. Repository Accessibility  
+2. Vote and comment on model 
+3. Enhancements in the UI
+4. Integration with GitLab
+5. Testing of application
+6. Bug Fixes and Code Refactoring
+7. Deployment of application
 
 ### Issues/Concerns:
-1. Facing issues with reloading one component on the button click on another component.
-2. Full text search in mongoDB for all the columns in a collection. Found work around by using $or aggregation
+1. 
+
 
 # RELATED WORK AND BIBLIOGRAPHY: 
 * Model Hub: http://app.modelhub.ai
 * Google Seedbank: https://research.google.com/seedbank/ 
 * GitHub
+* GitLab
