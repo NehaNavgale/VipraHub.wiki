@@ -5,7 +5,7 @@
 * Neha Navgale, Class ID: 19 
 
 # SUMMARY OF PROJECT INCREMENT 3
-
+In this increment we have incorporated suggestions received by Professor as a part of Increment 2 along with developing new features.We have provided features to download models, perform advance searching on models and view complete details of models in a dashboard.
 
 # DETAIL DESIGN OF FEATURES (USING TOOLS)
 ## Features 1
@@ -16,8 +16,8 @@
 3. 
 
 ## Features 2
-* Feature Name: 
-* Feature Description: 
+* Feature Name: Advance Searching of Models
+* Feature Description: Advance searching is the extension of search functionality which is implemented as a part of Increment 2. In this we have provided feature to filter the search results based on category and rating.
 
 ## Features 3
 * Feature Name: 
@@ -56,7 +56,8 @@ We have completed all the above mentioned 5 features
 ## Responsibilities:
 
 Neha (story points: 5):
-1. 
+1. Advance searching
+2. Complete home page view.
 
 Dharani (story points: 4):
 1. 
@@ -68,14 +69,12 @@ Naveena (story points:10):
 1. 
 
 ### Work to be Completed:
-
-1. Repository Accessibility  
-2. Vote and comment on model 
-3. Enhancements in the UI
-4. Integration with GitLab
-5. Testing of application
-6. Bug Fixes and Code Refactoring
-7. Deployment of application
+ 
+1. Vote and comment on model 
+2. Integration with GitLab
+3. Testing of application
+4. Bug Fixes and Code Refactoring
+5. Deployment of application
 
 ### Issues/Concerns:
 1. 
