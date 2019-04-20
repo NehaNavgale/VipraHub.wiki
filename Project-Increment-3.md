@@ -69,7 +69,8 @@ Pavan Kumar (story points: 10):
 2. Customizing the fixed layout 
 
 Naveena (story points:10): 
-1. 
+1. Modified upload functionality.Added option to upload experiments against models.
+2. Added models menu.
 
 ### Work to be Completed:
  
