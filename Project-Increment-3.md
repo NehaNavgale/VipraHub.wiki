@@ -5,7 +5,10 @@
 * Neha Navgale, Class ID: 19 
 
 # SUMMARY OF PROJECT INCREMENT 3
-In this increment we have incorporated suggestions received by Professor as a part of Increment 2 along with developing new features.We have provided features to download models, perform advance searching on models and view complete details of models in a dashboard.
+In this increment we have incorporated suggestions received by Professor as a part of Increment 2 along with developing new features. We have also customized the UI of the application to provide user interactive interface.  We are also providing below given new features:
+1. Feature to download models
+2. Perform advance searching on models
+3. View complete details of models in a model dashboard.
 
 # DETAIL DESIGN OF FEATURES (USING TOOLS)
 ## Features 1
