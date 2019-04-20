@@ -59,19 +59,19 @@ We have completed all the above mentioned 5 features
 
 ## Responsibilities:
 
-Neha (story points: 10):
+**Neha Navgale**(story points: 10):
 1. Advance searching.
 2. Completed home page view.
 
-Dharani (story points: 10):
+**Dharani Muli** (story points: 10):
 1. View page for Model
 2. Contributed for Layout customization.
 
-Pavan Kumar (story points: 10):
+**Pavan Kumar** (story points: 10):
 1. Download functionality 
 2. Customizing the fixed layout 
 
-Naveena (story points:10): 
+**Naveena Madepally** (story points:10): 
 1. Modified upload functionality.Added option to upload experiments against models.
 2. Added models menu.
 
