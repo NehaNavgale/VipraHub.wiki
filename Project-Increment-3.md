@@ -25,12 +25,12 @@ In this increment we have incorporated suggestions received by Professor as a pa
 
 
 ## Features 4
-* Feature Name: 
+* Feature Name: Option to upload experiment against model.
 * Feature Description: 
 
 ## Features 5
-* Feature Name:
-* Feature Description:  
+* Feature Name: Models menu
+* Feature Description: Menu for displaying all the models names and experiment names. 
 
 # IMPLEMENTATION
 ## Technologies used: Angular, NodeJS, MongoDB, ExpressJS
