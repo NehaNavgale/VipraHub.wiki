@@ -12,16 +12,17 @@ In this increment we have incorporated suggestions received by Professor as a pa
 * Feature Name: Download model from MongoDB
 * Feature Description:
 1. User is provided with an download button in user model view page
-2. Once user clicks the download button 
-3. 
+2. Once user clicks the download button a gipped folder will be downloaded to user's machine. 
+
 
 ## Features 2
-* Feature Name: Advance Searching of Models
+* Feature Name: Advanced Searching of Models
 * Feature Description: Advance searching is the extension of search functionality which is implemented as a part of Increment 2. In this we have provided feature to filter the search results based on category and rating.
 
 ## Features 3
-* Feature Name: 
-* Feature Description: 
+* Feature Name: View Page for Model 
+* Feature Description: View page for model is displayed when user selects a model from search result. This view displays the information about Model. The information includes meta data of the model and the architecture.
+
 
 ## Features 4
 * Feature Name: 
