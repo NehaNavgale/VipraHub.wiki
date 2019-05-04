@@ -4,7 +4,7 @@
 * Dharani Muli, Class ID: 18 
 * Neha Navgale, Class ID: 19 
 
-# SUMMARY OF PROJECT INCREMENT 3
+# SUMMARY OF PROJECT INCREMENT 4
 In this increment we have incorporated suggestions received from Professor as a part of Increment 2 and 3 along with developing new features. Below are the features that was implemented as part of Increment 4:
 1. Download uploaded models from MongoDB.
 2. Meta Data extraction from MongoDB.
@@ -52,12 +52,12 @@ In this increment we have incorporated suggestions received from Professor as a 
 1. We have separated both Front end and Back end into Heroku
 
 # IMPLEMENTATION
-## Technologies used: Angular, NodeJS, MongoDB, ExpressJS
+## Technologies used: Angular, NodeJS, MongoDB, ExpressJS, Heroku
 
 **Submitted code to GitHub**: https://github.com/NehaNavgale/VipraHub
 
 # EXISTING DESIGN/SERVICES/REST API
-NodeJS API, mongoDB routing, Heroku
+NodeJS API, mongoDB routing
 
 
 ### Posted Report to the Github Wiki: https://github.com/NehaNavgale/VipraHub/wiki/Project-Increment-4
