@@ -69,7 +69,7 @@ In this increment we have incorporated suggestions received from Professor as a 
 
 ![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Final%20Screenshots/8.png)
 
-![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Final%20Screenshots/9.png)
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Final%20Screenshots/9.jpg)
 
 ![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Final%20Screenshots/10.png)
 
