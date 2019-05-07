@@ -98,10 +98,6 @@ https://viprahub.herokuapp.com/
 1. Implemented Download from MongoDB Feature
 2. BugFixes.
 
-### Work to be Completed:
- 
-1. Should create video and presentation for application.
-2. Demonstrate our application.
 
 # RELATED WORK AND BIBLIOGRAPHY: 
 * Model Hub: http://app.modelhub.ai
