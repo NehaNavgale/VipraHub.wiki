@@ -51,6 +51,45 @@ In this increment we have incorporated suggestions received from Professor as a 
 * Feature Description:
 1. We have separated both Front end and Back end into Heroku
 
+## Application Screenshots
+
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Final%20Screenshots/1.png)
+
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Final%20Screenshots/2.png)
+
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Final%20Screenshots/3.png)
+
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Final%20Screenshots/4.png)
+
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Final%20Screenshots/5.png)
+
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Final%20Screenshots/6.png)
+
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Final%20Screenshots/7.png)
+
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Final%20Screenshots/8.png)
+
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Final%20Screenshots/9.png)
+
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Final%20Screenshots/10.png)
+
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Final%20Screenshots/11.png)
+
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Final%20Screenshots/12.png)
+
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Final%20Screenshots/13.png)
+
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Final%20Screenshots/14.png)
+
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Final%20Screenshots/15.png)
+
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Final%20Screenshots/16.png)
+
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Final%20Screenshots/17.png)
+
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Final%20Screenshots/18.png)
+
+
 # IMPLEMENTATION
 ## Technologies used: Angular, NodeJS, MongoDB, ExpressJS, Heroku
 
