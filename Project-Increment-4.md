@@ -120,7 +120,7 @@ https://viprahub.herokuapp.com/
 **Neha Navgale**(story points: 10):
 1. Made Enhancements in the search result.
 2. Made Dashboard dynamic.
-3. Deployed application into Heroku.
+3. Deployed backend application into Heroku.
 4. Bug fixes.
 
 **Dharani Muli** (story points: 10):
@@ -131,7 +131,8 @@ https://viprahub.herokuapp.com/
 
 **Pavan Kumar** (story points: 10):
 1. Extracted Meta data from MongoDB and integrated with the view model
-2. BugFixes.
+2. Deployed front end application
+3. BugFixes.
 
 **Naveena Madepally** (story points:10): 
 1. Implemented Download from MongoDB Feature
