@@ -85,7 +85,7 @@ ii.	Download Model
 ### ZenHub Screenshots
 1.	Created tasks for all increments in ZenHub
 
-![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/ZenHub%20ScreenShots/1.png)
+![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Wireframes/Signup.png)
 
 2.	Moved closed tasks to “Closed” Pipeline in Zenhub
 
