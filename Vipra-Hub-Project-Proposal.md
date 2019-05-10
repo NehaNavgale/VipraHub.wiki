@@ -83,42 +83,53 @@ ii.	Download Model
 * Test implemented features
 
 ### Wireframes
-1.	Registration page:
+1.Registration page:
+
 ![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Wireframes/Signup.png)
 
-2.	Login page:
+2.Login page:
+
 ![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Wireframes/Login.png)
 
-3.	Home page:
+3.Home page:
+
 ![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Wireframes/HomePage.png)
 
-4.	User Dashboard:
+4.User Dashboard:
+
 ![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Wireframes/Dashboard.PNG)
 
-5.	Search Page:
+5.Search Page:
+
 ![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Wireframes/Search.png)
 
-6.	Model Dashboard:
+6.Model Dashboard:
+
 ![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/Wireframes/modelDashboard.png)
 
 
 ### ZenHub Screenshots
-1.	Created tasks for all increments in ZenHub
+
+1.Created tasks for all increments in ZenHub
 
 ![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/ZenHub%20ScreenShots/1.png)
 
-2.	Moved closed tasks to “Closed” Pipeline in Zenhub
+2.Moved closed tasks to “Closed” Pipeline in Zenhub
 
 ![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/ZenHub%20ScreenShots/2.png)
 
-3.   Created Burndown chart for all the miles stoned
+3.Created Burndown chart for all the miles stoned
 
 ![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/ZenHub%20ScreenShots/3.png)
 
+
 ![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/ZenHub%20ScreenShots/4.png)
 
-4.	Burndown Chart for Closed Tasks
+
+4.Burndown Chart for Closed Tasks
+
 ![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/ZenHub%20ScreenShots/5.png)
+
 
 ![](https://raw.githubusercontent.com/NehaNavgale/VipraHub/master/Requirements/ZenHub%20ScreenShots/6.png)
 
